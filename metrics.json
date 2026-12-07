@@ -1,0 +1,11 @@
+{
+  "best_model": "Logistic Regression",
+  "cv_roc_auc": {
+    "Logistic Regression": 0.6182406986367411,
+    "Random Forest": 0.6130465554382913
+  },
+  "test_roc_auc": 0.6111827917653622,
+  "baseline_accuracy": 0.7655372350063417,
+  "n_bookings": 27594,
+  "cancellation_rate": 0.2345075016307893
+}
